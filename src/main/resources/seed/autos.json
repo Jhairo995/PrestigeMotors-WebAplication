@@ -64,7 +64,7 @@
     "condicion": "NUEVO"
   },
   {
-    "slug": "chevrolet-c8",
+    "slug": "corvette-c8",
     "nombre": "Chevrolet Corvette Stingray",
     "marca": "Chevrolet",
     "modelo": "Corvette Stingray (C8)",
@@ -96,7 +96,7 @@
     "condicion": "NUEVO"
   },
   {
-    "slug": "ford-f150-raptor",
+    "slug": "ford-f-150-raptor",
     "nombre": "Ford F-150 Raptor",
     "marca": "Ford",
     "modelo": "F-150 Raptor",
@@ -256,7 +256,7 @@
     "condicion": "NUEVO"
   },
   {
-    "slug": "ford-f150-powerboost",
+    "slug": "ford-f-150-powerboost",
     "nombre": "Ford F-150 Lariat",
     "marca": "Ford",
     "modelo": "F-150 Lariat",
